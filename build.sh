@@ -91,3 +91,4 @@ borg create borg_test::1 borg
 borg list borg_test
 borg info borg_test::1
 borg list borg_test::1
+rm -rf borg_test
