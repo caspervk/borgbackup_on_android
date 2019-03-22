@@ -41,8 +41,8 @@ Install [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.and
 
 Copy backup script to a folder where Termux:Task can find it
 ```bash
-mkdir ~/.termux/tasker
-cp backup .termux/tasker/backup.sh
+mkdir -p ~/.termux/tasker
+cp backup.sh ~/.termux/tasker/backup.sh
 ```
 
 Create a repository passphrase (and remember to back it up!!)

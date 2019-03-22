@@ -1,5 +1,5 @@
 #!/data/data/com.termux/files/usr/bin/bash
 date
-tsudo "~/borgbackup_on_android/borg.sh"
+tsudo "/data/data/com.termux/files/home/borgbackup_on_android/borg.sh"
 date
 read
